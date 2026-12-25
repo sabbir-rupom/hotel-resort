@@ -48,10 +48,13 @@
               </div>
             </article>
           @empty
-            <div class="empty-blog-card text-center">
-              <h3>@lang('No Blog Articles Available')</h3>
-              <p class="text-muted mt-2">@lang('Try clearing your search or selecting a different category.')</p>
-            </div>
+            <x-frontend.empty-state
+              icon="fas fa-newspaper"
+              :title="__('No Blog Articles Available')"
+              :message="__('Try clearing your search or selecting a different category.')"
+              :actionText="__('View All Articles')"
+              :actionUrl="route('blog.index')"
+            />
           @endforelse
 
           @if ($blogs->hasPages())

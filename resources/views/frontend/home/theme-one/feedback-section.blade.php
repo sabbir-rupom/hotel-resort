@@ -1,11 +1,12 @@
 <section class="home feedback-section-area section-padding">
   <div class="container a-container">
-    <div class="section-title text-center mb-5" data-reveal="up">
-      <div class="row justify-content-center">
-        <div class="col-lg-7">
-          <span class="title-top">{{ __($home->testimonial_section_title ?? 'Guest Reviews') }}</span>
-          <h1>{{ __($home->testimonial_section_subtitle ?? 'What Our Guests Say') }}</h1>
-        </div>
+    <div class="row justify-content-center mb-5" data-reveal="up">
+      <div class="col-lg-7">
+        <x-frontend.section-header
+          :eyebrow="__($home->testimonial_section_title ?? 'Guest Reviews')"
+          :title="__($home->testimonial_section_subtitle ?? 'What Our Guests Say')"
+          class="mb-0"
+        />
       </div>
     </div>
 

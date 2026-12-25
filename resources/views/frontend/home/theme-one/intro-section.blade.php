@@ -10,10 +10,13 @@
       </div>
 
       <div class="col-lg-6" data-reveal="right" data-reveal-delay="120">
-        <div class="section-title mb-3">
-          <span class="title-top with-border">{{ __($home->intro_primary_title ?? 'Welcome to Our Resort') }}</span>
-          <h1>{{ __($home->intro_secondary_title ?? 'Where Refined Luxury Meets Warm Hospitality') }}</h1>
-        </div>
+        <x-frontend.section-header
+          :eyebrow="__($home->intro_primary_title ?? 'Welcome to Our Resort')"
+          :title="__($home->intro_secondary_title ?? 'Where Refined Luxury Meets Warm Hospitality')"
+          align="left"
+          :withBorder="true"
+          class="mb-3"
+        />
 
         <p class="welcome-lead">
           {{ __($home->intro_text ?? '') }}

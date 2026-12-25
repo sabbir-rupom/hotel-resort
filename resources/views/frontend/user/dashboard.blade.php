@@ -5,107 +5,20 @@
 @endsection
 
 @section('breadcrumb')
-  <x-frontend.breadcrumb breadTitle="{!! __('Dashboard') !!}" item0="{!! __('User') !!}"
-    item1="{!! __('Home') !!}" />
+  <x-frontend.breadcrumb :breadTitle="__('Dashboard')" :item0="__('User')" :item1="__('Home')" />
 @endsection
 
 @section('panel')
-    <h5 class="text--secondary mb-3">@lang('Booking Overview')</h5>
-    <div class="row gy-4 pb-3">
-      <div class="col-xxl-4 col-sm-6 col-lg-4">
-        <div class="widget widget--base">
-          <div class="widget__header">
-            <div class="widget__icon">
-              <i class="las la-clipboard-list"></i>
-            </div>
-          </div>
-          <div class="widget__body">
-            <h6 class="widget__title"> @lang('Total')</h6>
-            <h3 class="widget__amount">{{ $booking['total'] }}</h3>
-          </div>
-        </div>
-      </div>
+  <h5 class="text--secondary mb-3">@lang('Booking Overview')</h5>
+  <div class="row gy-4 pb-3">
+    <x-frontend.stat-widget :title="__('Total')" :amount="$booking['total']" icon="las la-clipboard-list" variant="base" />
+    <x-frontend.stat-widget :title="__('Requested')" :amount="$booking['request']" icon="las la-book" variant="primary" />
+    <x-frontend.stat-widget :title="__('Active')" :amount="$booking['successful']" icon="las la-check" variant="success" />
+    <x-frontend.stat-widget :title="__('Cancelled')" :amount="$booking['cancelled']" icon="las la-times" variant="danger" />
+    <x-frontend.stat-widget :title="__('Checked Out')" :amount="$booking['checkedOut']" icon="las la-list-alt" variant="dark" />
+    <x-frontend.stat-widget :title="__('Payment')" :amount="$general->cur_sym . showAmount($booking['total_payment'])" icon="la la-money" variant="dark" />
+  </div>
 
-      <div class="col-xxl-4 col-sm-6 col-lg-4">
-        <div class="widget widget--primary">
-          <div class="widget__header">
-            <div class="widget__icon">
-              <i class="las la-book"></i>
-            </div>
-          </div>
-          <div class="widget__body">
-            <h6 class="widget__title"> @lang('Requested')</h6>
-            <h3 class="widget__amount">{{ $booking['request'] }}</h3>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-xxl-4 col-sm-6 col-lg-4">
-        <div class="widget widget--success">
-          <div class="widget__header">
-            <div class="widget__icon">
-              <i class="las la-check"></i>
-            </div>
-          </div>
-          <div class="widget__body">
-            <h6 class="widget__title"> @lang('Active')</h6>
-            <h3 class="widget__amount">{{ $booking['successful'] }}</h3>
-          </div>
-        </div>
-      </div>
-      <div class="col-xxl-4 col-sm-6 col-lg-4">
-        <div class="widget widget--danger">
-          <div class="widget__header">
-            <div class="widget__icon">
-              <i class="las la-times"></i>
-            </div>
-          </div>
-          <div class="widget__body">
-            <h6 class="widget__title"> @lang('Cancelled')</h6>
-            <h3 class="widget__amount">{{ $booking['cancelled'] }}</h3>
-          </div>
-        </div>
-      </div>
-      <div class="col-xxl-4 col-sm-6 col-lg-4">
-        <div class="widget widget--dark">
-          <div class="widget__header">
-            <div class="widget__icon">
-              <i class="las la-list-alt"></i>
-            </div>
-          </div>
-          <div class="widget__body">
-            <h6 class="widget__title"> @lang('Checked Out')</h6>
-            <h3 class="widget__amount">{{ $booking['checkedOut'] }}</h3>
-          </div>
-        </div>
-      </div>
-      <div class="col-xxl-4 col-sm-6 col-lg-4">
-        <div class="widget widget--dark">
-          <div class="widget__header">
-            <div class="widget__icon">
-              <i class="la la-money"></i>
-            </div>
-          </div>
-          <div class="widget__body">
-            <h6 class="widget__title"> @lang('Payment')</h6>
-            <h3 class="widget__amount">{{ $general->cur_sym . showAmount($booking['total_payment']) }}</h3>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <h5 class="text--secondary my-3">@lang('Recent Bookings')</h5>
-    @include('partials.user.booking-history-table', $bookings)
+  <h5 class="text--secondary my-3">@lang('Recent Bookings')</h5>
+  @include('partials.user.booking-history-table', $bookings)
 @endsection
-
-
-@push('css')
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500&display=swap');
-
-    .widget__amount {
-      font-family: 'Rajdhani', sans-serif;
-      font-weight: 500;
-    }
-  </style>
-@endpush

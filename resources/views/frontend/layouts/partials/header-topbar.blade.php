@@ -68,17 +68,7 @@
           @endauth
         </ul>
 
-        @if ($socialLinks->count() > 0)
-          <ul class="top-social-icon list-inline d-none d-md-flex">
-            @foreach ($socialLinks as $link)
-              <li>
-                <a target="_blank" rel="noopener noreferrer" href="{{ $link->url }}" aria-label="Social link">
-                  {!! sanitizeHtml($link->icon_html) !!}
-                </a>
-              </li>
-            @endforeach
-          </ul>
-        @endif
+        <x-frontend.social-links :links="$socialLinks" listClass="top-social-icon list-inline d-none d-md-flex" />
       </div>
     </div>
   </div>

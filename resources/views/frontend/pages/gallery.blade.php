@@ -42,11 +42,11 @@
         </div>
         <!-- Render End -->
       @else
-        <div class="row text-center">
-          <div class="col">
-            <h3>@lang('No Gallery Found!')</h3>
-          </div>
-        </div>
+        <x-frontend.empty-state
+          icon="fas fa-images"
+          :title="__('No Gallery Photos Found')"
+          :message="__('Check back soon for new resort photography.')"
+        />
       @endif
     </div>
   </section>

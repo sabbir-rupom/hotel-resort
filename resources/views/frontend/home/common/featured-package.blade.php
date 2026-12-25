@@ -3,10 +3,11 @@
     <div class="container a-container">
       <div class="row justify-content-center mb-5">
         <div class="col-lg-7 col-md-9" data-reveal="up">
-          <div class="section-title text-center mb-0">
-            <span class="title-top">{{ __($home->package_section_title ?? 'Featured Tour Packages') }}</span>
-            <h1>{{ __($home->package_section_subtitle ?? 'Take a Look at Our Awesome Packages') }}</h1>
-          </div>
+          <x-frontend.section-header
+            :eyebrow="__($home->package_section_title ?? 'Featured Tour Packages')"
+            :title="__($home->package_section_subtitle ?? 'Take a Look at Our Awesome Packages')"
+            class="mb-0"
+          />
         </div>
       </div>
 

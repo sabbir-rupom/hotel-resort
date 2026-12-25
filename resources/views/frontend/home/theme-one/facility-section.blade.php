@@ -3,10 +3,14 @@
     <div class="row align-items-center g-5">
       <div class="col-lg-6">
         <div class="feature-left">
-          <div class="section-title mb-4" data-reveal="up">
-            <span class="title-top with-border">{{ __($home->facility_section_title ?? 'Resort Facilities') }}</span>
-            <h1>{{ __($home->facility_section_subtitle ?? 'Curated Amenities for Every Stay') }}</h1>
-          </div>
+          <x-frontend.section-header
+            :eyebrow="__($home->facility_section_title ?? 'Resort Facilities')"
+            :title="__($home->facility_section_subtitle ?? 'Curated Amenities for Every Stay')"
+            align="left"
+            :withBorder="true"
+            class="mb-4"
+            data-reveal="up"
+          />
 
           @if ($facilities->count() > 0)
             <ul class="feature-list">

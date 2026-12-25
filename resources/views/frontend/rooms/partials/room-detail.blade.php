@@ -36,13 +36,11 @@
       <span class="room-detail-eyebrow">{{ $roomType->category }}</span>
 
       <div class="room-rating-pill">
-        <div class="rating-inline">
-          @for ($i = 1; $i <= 5; $i++)
-            <i class="fas fa-star {{ $roomType->avgRating() >= $i ? 'active' : '' }}"></i>
-          @endfor
-        </div>
-        <span class="rating-score">{{ number_format($roomType->avgRating() ?: 5, 1) }}</span>
-        <span class="rating-count">({{ $roomType->roomReviews->count() }})</span>
+        <x-frontend.star-rating
+          :rating="$roomType->avgRating()"
+          :showScore="true"
+          :reviewCount="$roomType->roomReviews->count()"
+        />
       </div>
     </div>
 
@@ -207,11 +205,7 @@
                           <h6 class="mb-0">{{ $review->user?->fullname ?? __('Guest') }}</h6>
                           <span class="comment-date">{{ showDateTime($review->created_at, 'd M Y') }}</span>
                         </div>
-                        <div class="rating-inline">
-                          @for ($i = 1; $i <= 5; $i++)
-                            <i class="fas fa-star {{ (int) $review->rating >= $i ? 'active' : '' }}"></i>
-                          @endfor
-                        </div>
+                        <x-frontend.star-rating :rating="(int) $review->rating" />
                       </div>
                       <p class="comment-text mb-0 mt-2">{{ $review->comment ?? $review->review ?? '' }}</p>
                     </div>

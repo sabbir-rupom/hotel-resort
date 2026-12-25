@@ -42,17 +42,7 @@
           @endif
         </ul>
 
-        @if ($socialLinks->count() > 0)
-          <ul class="social-icons">
-            @foreach ($socialLinks as $link)
-              <li>
-                <a target="_blank" rel="noopener noreferrer" href="{{ $link->url }}" aria-label="Social link">
-                  {!! sanitizeHtml($link->icon_html) !!}
-                </a>
-              </li>
-            @endforeach
-          </ul>
-        @endif
+        <x-frontend.social-links :links="$socialLinks" listClass="social-icons" />
       </div>
     </div>
 

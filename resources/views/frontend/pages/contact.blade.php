@@ -13,11 +13,12 @@
     <div class="container a-container">
       <div class="row justify-content-center mb-5">
         <div class="col-lg-7 text-center" data-reveal="up">
-          <div class="section-title mb-0">
-            <span class="title-top">@lang('Get In Touch')</span>
-            <h1>@lang('We Are Here to Help Plan Your Stay')</h1>
-            <p>@lang('Reach out to our concierge team for reservations, private villa inquiries, or bespoke resort experiences.')</p>
-          </div>
+          <x-frontend.section-header
+            :eyebrow="__('Get In Touch')"
+            :title="__('We Are Here to Help Plan Your Stay')"
+            :subtitle="__('Reach out to our concierge team for reservations, private villa inquiries, or bespoke resort experiences.')"
+            class="mb-0"
+          />
         </div>
       </div>
 
@@ -83,11 +84,13 @@
       <div class="row justify-content-center">
         <div class="col-lg-10" data-reveal="up">
           <div class="contact-form-card">
-            <div class="section-title text-center mb-4">
-              <span class="title-top">@lang('Direct Inquiry')</span>
-              <h2>@lang('Send Us a Message')</h2>
-              <p>@lang('Fill out the form below and our hospitality team will reply promptly.')</p>
-            </div>
+            <x-frontend.section-header
+              :eyebrow="__('Direct Inquiry')"
+              :title="__('Send Us a Message')"
+              :subtitle="__('Fill out the form below and our hospitality team will reply promptly.')"
+              headingTag="h2"
+              class="mb-4"
+            />
 
             <form action="{{ route('contact.email') }}" method="POST">
               @csrf

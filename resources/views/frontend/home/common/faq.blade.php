@@ -4,10 +4,13 @@
       <div class="row align-items-center g-5">
         <div class="col-lg-6">
           <div class="feature-left">
-            <div class="section-title mb-4">
-              <span class="title-top with-border">{{ __($home->faq_section_title ?? 'Frequently Asked Questions') }}</span>
-              <h1>{{ __($home->faq_section_subtitle ?? 'Everything You Need to Know') }}</h1>
-            </div>
+            <x-frontend.section-header
+              :eyebrow="__($home->faq_section_title ?? 'Frequently Asked Questions')"
+              :title="__($home->faq_section_subtitle ?? 'Everything You Need to Know')"
+              align="left"
+              :withBorder="true"
+              class="mb-4"
+            />
 
             <div class="feature-accordion accordion" id="faqAccordion">
               @foreach ($faqs as $faq)

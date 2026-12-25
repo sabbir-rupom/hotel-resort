@@ -3,10 +3,13 @@
     <div class="container a-container">
       <div class="row align-items-end justify-content-between g-3 mb-5">
         <div class="col-lg-7">
-          <div class="section-title mb-0">
-            <span class="title-top with-border">{{ __('Latest Stories') }}</span>
-            <h1>{{ __('Take a Look at Our Resort Journal') }}</h1>
-          </div>
+          <x-frontend.section-header
+            :eyebrow="__('Latest Stories')"
+            :title="__('Take a Look at Our Resort Journal')"
+            align="left"
+            :withBorder="true"
+            class="mb-0"
+          />
         </div>
         <div class="col-lg-5 text-lg-end">
           <a href="{{ route('blog.index') }}" class="btn btn-primary btn-filled">
