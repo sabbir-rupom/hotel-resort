@@ -1,0 +1,167 @@
+section.auth-section {
+  padding: 4rem 0;
+  background-color: #fafafa;
+
+  .auth-banner-img {
+    border-radius: 15px;
+  }
+
+  .form-container {
+    border: 1px solid #dfe9f4;
+    border-radius: 10px;
+    padding: 30px;
+    background-color: white;
+
+    .form-group {
+      label {
+        color: var(--bs-secondary);
+        margin-bottom: 0.5rem;
+      }
+
+      ::placeholder {
+        color: #bbb;
+        font-weight: 400;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      input[type="url"],
+      input[type="number"],
+      input[type="tel"],
+      input[type="password"],
+      select,
+      textarea,
+      .nice-select,
+      .nice-input {
+        height: 52px;
+        line-height: 50px;
+        padding: 0 44px 0 16px;
+      }
+
+      select.nice-select {
+        height: 52px;
+      }
+
+      span.input-lock,
+      span.input-eye {
+        position: absolute;
+        right: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 30px;
+        height: 30px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text-muted);
+        cursor: pointer;
+        z-index: 2;
+        transition: color var(--transition-fast);
+
+        &:hover {
+          color: var(--bs-primary);
+        }
+
+        i {
+          position: static;
+          transform: none;
+          pointer-events: auto;
+          font-size: 0.95rem;
+        }
+      }
+
+      span.input-lock {
+        display: none;
+      }
+    }
+
+    .input-wrap {
+      position: relative;
+
+      & > i {
+        right: 16px;
+      }
+    }
+
+    button[type="submit"] {
+      padding: 1rem;
+      border-radius: 5px;
+    }
+  }
+}
+
+.secure-password-popup {
+  position: relative;
+  .input-popup {
+    display: none;
+
+    &::after {
+      position: absolute;
+      content: "";
+      bottom: -19px;
+      left: 50%;
+      margin-left: -5px;
+      border-width: 10px 10px 10px 10px;
+      border-style: solid;
+      border-color: transparent transparent #1a1a1a transparent;
+      -webkit-transform: rotate(180deg);
+      -ms-transform: rotate(180deg);
+      transform: rotate(180deg);
+    }
+
+    p {
+      padding-left: 20px;
+      position: relative;
+
+      &::before {
+        position: absolute;
+        content: "";
+        font-family: "Line Awesome Free";
+        font-weight: 900;
+        left: 0;
+        top: 4px;
+        line-height: 1;
+        font-size: 18px;
+      }
+
+      &.error {
+        text-decoration: line-through;
+
+        &::before {
+          content: "\f057";
+          color: #ea5455;
+        }
+      }
+
+      &.success::before {
+        content: "\f058";
+        color: #2E8B6E;
+      }
+    }
+  }
+
+  &.hover-input-popup {
+    .input-popup {
+      display: block;
+      position: absolute;
+      bottom: 130%;
+      left: 50%;
+      width: 280px;
+      background-color: var(--bs-secondary);
+      color: white;
+      padding: 20px;
+      border-radius: 5px;
+      -webkit-border-radius: 5px;
+      -moz-border-radius: 5px;
+      -ms-border-radius: 5px;
+      -o-border-radius: 5px;
+      -webkit-transform: translateX(-50%);
+      -ms-transform: translateX(-50%);
+      transform: translateX(-50%);
+      -webkit-transition: all 0.3s;
+      -o-transition: all 0.3s;
+      transition: all 0.3s;
+      z-index: 1;
+    }
+  }
+}

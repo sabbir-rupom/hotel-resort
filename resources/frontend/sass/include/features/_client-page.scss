@@ -1,0 +1,478 @@
+.client-page-section {
+  // -----------------------------
+  // User Portal Sidebar CSS START
+  // -----------------------------
+  .user-sidebar {
+    border: 1px solid rgb(0 0 0 / 7%);
+    border-radius: 5px;
+
+    .user-sidebar__top {
+      padding: 3.125rem 1.25rem;
+    }
+
+    .user-sidebar-toggler {
+      font-size: 20px;
+    }
+
+    .user-sidebar-open-btn {
+      background-color: transparent;
+      display: none;
+    }
+
+    .user-sidebar__menu {
+      li {
+        padding: 1rem;
+        border-bottom: 1px dashed rgb(0 0 0 / 7%);
+
+        a {
+          padding: 0.5rem 1rem;
+          font-size: 1rem;
+          color: #555555;
+
+          &:hover {
+            color: var(--bs-primary);
+          }
+
+          i {
+            margin-right: 0.5rem;
+          }
+        }
+
+        &:first-child {
+          margin-top: 0.25rem;
+          a {
+            padding-top: 2rem;
+          }
+        }
+
+        &:last-child {
+          margin-bottom: 0.25rem;
+          border-bottom: 0;
+          a {
+            padding-bottom: 2rem;
+          }
+        }
+
+        &:nth-child(odd).active a,
+        &.active a {
+          font-weight: 700;
+          color: var(--bs-primary);
+        }
+      }
+    }
+  }
+
+  .user-sidebar-toggler-wrapper {
+    background: var(--bs-primary);
+    padding: 5px 10px;
+    border: 1px solid #ebebeb;
+    margin-bottom: 1.5rem;
+    color: #fff;
+    border-radius: 5px;
+  }
+
+  //////////////////////
+  /// Media Queries
+  /// /////////////////
+  @media (max-width: 1199px) {
+    .user-sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      transform: translateX(-100%);
+      transition: 0.4s;
+      max-width: 350px;
+      width: 100%;
+      z-index: 999;
+      background-color: #fff;
+      height: 100%;
+      border-radius: 0;
+      border: 0;
+      overflow: unset;
+      //   overflow-y: auto;
+
+      &.active {
+        transform: translateX(0);
+      }
+
+      &.sidebar-close {
+        position: fixed;
+        right: 0;
+        top: 0;
+        height: 59px;
+        padding: 10px;
+        line-height: 1;
+        font-size: 20px;
+        background: #ea5455;
+        color: #fff;
+      }
+    }
+    .user-sidebar__top {
+      padding: 1.25rem 1.875rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .sidebar-close {
+      position: fixed;
+      right: 0;
+      top: 0;
+      height: 45px;
+      padding: 9px;
+      line-height: 1;
+      font-size: 20px;
+      background: #ea5455;
+      color: #fff;
+      border: 0;
+    }
+
+    .sidebar-wrapper:has(.user-sidebar.active) {
+      position: fixed;
+      width: 100%;
+      height: 100vh;
+      background-color: rgba(0, 0, 0, 0.5);
+      z-index: 100;
+      left: 0;
+      top: 0;
+    }
+  }
+
+  @media (max-width: 575px) {
+    .user-sidebar .user-sidebar__top {
+      padding: 1.25rem;
+    }
+  }
+
+  @media (max-width: 575px) {
+    .user-sidebar .user-sidebar__top img {
+      max-width: 200px;
+      max-height: 30px;
+    }
+  }
+
+  // ----- User Portal Sidebar CSS END ----- //
+
+  // -----------------------------
+  // User Portal Widget CSS START
+  // -----------------------------
+  .widget {
+    padding: 15px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    isolation: isolate;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 5px;
+    isolation: isolate;
+
+    .widget__title {
+      color: rgba(0, 40, 78, 0.7);
+      font-weight: 500;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    .widget__icon {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 25px;
+      position: relative;
+      background: #f5f5f5;
+    }
+
+    .widget__body-icon {
+      position: absolute;
+      right: 30px 15px;
+      bottom: 15px;
+      font-size: 3rem;
+      line-height: 1;
+      z-index: -1;
+      opacity: 0.2;
+      box-shadow: 0 0 10px 0 #ede7e7;
+    }
+
+    .widget__amount {
+      font-size: 1.5rem;
+      line-height: 1.3;
+      color: #888888;
+    }
+  }
+
+  @media screen and (min-width: 768px) {
+    .widget {
+      padding: 20px 15px;
+    }
+  }
+
+  .widget--base {
+    .widget__icon {
+      color: rgba(171, 138, 98, 0.8);
+    }
+
+    .widget__body-icon {
+      color: #ab8a62;
+    }
+  }
+
+  .widget--primary .widget__icon {
+    color: rgba(30, 159, 242, 0.8);
+  }
+
+  .widget--primary .widget__body-icon {
+    color: #1e9ff2;
+  }
+
+  .widget--success .widget__icon {
+    color: rgba(46, 139, 110, 0.8);
+  }
+
+  .widget--success .widget__body-icon {
+    color: #2E8B6E;
+  }
+
+  .widget--warning .widget__icon {
+    color: rgba(255, 159, 67, 0.8);
+  }
+
+  .widget--warning .widget__body-icon {
+    color: #ff9f43;
+  }
+
+  .widget--danger .widget__icon {
+    color: rgba(234, 84, 85, 0.8);
+  }
+
+  .widget--danger .widget__body-icon {
+    color: #ea5455;
+  }
+
+  .widget--dark .widget__icon {
+    color: rgba(33, 33, 33, 0.8);
+  }
+
+  .widget--dark .widget__body-icon {
+    color: #212121;
+  }
+
+  // ----- User Portal Widget CSS END ----- //
+
+  // ------------------------------------------------
+  // ------ User Portal Custom Card CSS START -------
+  // ------------------------------------------------
+
+  .card.custom--card {
+    border: 1px solid #e5e5e5;
+    background-color: #fafafa;
+
+    .card-header {
+      padding: 1rem 1.25rem;
+      border-color: #f5f0f0;
+      background-color: #ffffff;
+      color: #fff !important;
+      .card-title {
+        margin-bottom: 0 !important;
+        color: #666;
+      }
+    }
+
+    .card-body {
+      padding: 1.25rem;
+      background-color: #ffff;
+
+      form {
+        label {
+          color: var(--bs-secondary);
+          margin-bottom: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="url"],
+        input[type="number"],
+        input[type="tel"],
+        input[type="password"],
+        select,
+        .nice-select,
+        .nice-input {
+          height: 60px;
+          line-height: 60px;
+          padding: 0 30px 0 20px;
+        }
+
+        button[type="submit"] {
+          padding: 1rem;
+          border-radius: 5px;
+        }
+      }
+    }
+  }
+
+  ::placeholder {
+    color: #bbb;
+    font-weight: 400;
+  }
+}
+.table {
+  > :not(:first-child) {
+    border-top: none;
+  }
+
+  [data-label] {
+    position: relative;
+  }
+
+  [data-label]::before {
+    position: absolute;
+    content: attr(data-label);
+    font-weight: 700;
+    top: 0;
+    left: 0;
+    padding: 0.8125rem 0.9375rem;
+    display: none;
+    font-size: 1rem;
+  }
+}
+
+/**
+** Table CSS
+*/
+.custom--table {
+  margin-bottom: 0;
+  box-shadow: 0 1px 3px 0 #0000000f;
+
+  &.head-dark {
+    background-color: #212121;
+  }
+
+  thead {
+    border-bottom: 1px solid rgb(0 0 0 / 7%);
+
+    th {
+      border: none !important;
+      padding: 0.9375rem 1.5625rem;
+      background-color: var(--bs-primary);
+      color: white;
+      font-weight: 700;
+      font-size: 0.875rem;
+      text-align: center;
+      vertical-align: middle;
+
+      &:first-child {
+        text-align: left;
+        border-radius: 5px 0 0 0;
+      }
+
+      &:last-child {
+        text-align: right;
+        border-radius: 0 5px 0 0;
+      }
+    }
+  }
+
+  tbody {
+    tr {
+      border-bottom: 1px solid rgb(0 0 0 / 7%);
+      background-color: #fff;
+    }
+
+    td {
+      border: none;
+      padding: .5rem 1.5625rem;
+      color: #555555;
+      text-align: center;
+      vertical-align: middle;
+      &:first-child {
+        text-align: left;
+      }
+      &:last-child {
+        text-align: right;
+      }
+
+      .icon-btn {
+        font-size: 15px;
+      }
+    }
+  }
+}
+
+@media (max-width: 991px) {
+  .table-responsive--md thead {
+    display: none;
+  }
+
+  .table-responsive--md tbody {
+    border: 1px solid #e5e5e5 !important;
+  }
+
+  .table-responsive--md tbody tr:nth-child(even) {
+    background-color: #fff;
+  }
+
+  .table-responsive--md tbody tr:nth-child(odd) {
+    background-color: whitesmoke;
+  }
+
+  .table-responsive--md tbody tr td {
+    padding-right: 15px;
+  }
+
+  .table-responsive--md tbody tr td:last-child {
+    padding-right: 15px;
+  }
+
+  .table-responsive--md tr th,
+  .table-responsive--md tr td {
+    display: block;
+    padding-left: 45% !important;
+    text-align: right !important;
+  }
+
+  .table-responsive--md tr th:first-child,
+  .table-responsive--md tr td:first-child {
+    border-top: none !important;
+  }
+
+  .table-responsive--md [data-label]::before {
+    display: block;
+  }
+}
+
+@media (max-width: 767px) {
+  .table-responsive--sm thead {
+    display: none;
+  }
+
+  .table-responsive--sm tbody tr:nth-child(odd) {
+    background-color: f7f7f7;
+  }
+
+  .table-responsive--sm tbody tr td {
+    padding-right: 15px;
+  }
+
+  .table-responsive--sm tbody tr td:last-child {
+    padding-right: 15px;
+  }
+
+  .table-responsive--sm tr th,
+  .table-responsive--sm tr td {
+    display: block;
+    padding-left: 45% !important;
+    text-align: right !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.08) !important;
+  }
+
+  .table-responsive--sm tr th:first-child,
+  .table-responsive--sm tr td:first-child {
+    border-top: none !important;
+  }
+
+  .table-responsive--sm [data-label]::before {
+    display: block;
+  }
+}

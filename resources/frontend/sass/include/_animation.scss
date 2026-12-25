@@ -1,0 +1,293 @@
+/* Animation keyframes */
+@-webkit-keyframes bouncingLoader {
+  from {
+    width: 0.1rem;
+    height: 0.1rem;
+    opacity: 1;
+    -webkit-transform: translate3d(0);
+    transform: translate3d(0);
+  }
+
+  to {
+    width: 1rem;
+    height: 1rem;
+    opacity: 0.1;
+    -webkit-transform: translate3d(0, -1rem, 0);
+    transform: translate3d(0, -1rem, 0);
+  }
+}
+
+@keyframes bouncingLoader {
+  from {
+    width: 0.1rem;
+    height: 0.1rem;
+    opacity: 1;
+    -webkit-transform: translate3d(0);
+    transform: translate3d(0);
+  }
+
+  to {
+    width: 1rem;
+    height: 1rem;
+    opacity: 0.1;
+    -webkit-transform: translate3d(0, -1rem, 0);
+    transform: translate3d(0, -1rem, 0);
+  }
+}
+
+@-webkit-keyframes twirlAnimation {
+  0% {
+    -webkit-transform: translate(0, 0) rotate(0deg);
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  20% {
+    -webkit-transform: translate(16px, -1px) rotate(36deg);
+    transform: translate(16px, -1px) rotate(36deg);
+  }
+
+  40% {
+    -webkit-transform: translate(40px, 15px) rotate(72deg);
+    transform: translate(40px, 15px) rotate(72deg);
+  }
+
+  60% {
+    -webkit-transform: translate(40px, 30px) rotate(108deg);
+    transform: translate(40px, 30px) rotate(108deg);
+  }
+
+  80% {
+    -webkit-transform: translate(-30px, 15px) rotate(144deg);
+    transform: translate(-30px, 15px) rotate(144deg);
+  }
+
+  100% {
+    -webkit-transform: translate(0, 0) rotate(0deg);
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
+@keyframes twirlAnimation {
+  0% {
+    -webkit-transform: translate(0, 0) rotate(0deg);
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  20% {
+    -webkit-transform: translate(16px, -1px) rotate(36deg);
+    transform: translate(16px, -1px) rotate(36deg);
+  }
+
+  40% {
+    -webkit-transform: translate(40px, 15px) rotate(72deg);
+    transform: translate(40px, 15px) rotate(72deg);
+  }
+
+  60% {
+    -webkit-transform: translate(40px, 30px) rotate(108deg);
+    transform: translate(40px, 30px) rotate(108deg);
+  }
+
+  80% {
+    -webkit-transform: translate(-30px, 15px) rotate(144deg);
+    transform: translate(-30px, 15px) rotate(144deg);
+  }
+
+  100% {
+    -webkit-transform: translate(0, 0) rotate(0deg);
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
+@-webkit-keyframes rotated {
+  0% {
+    -webkit-transform: rotate(-360deg);
+    transform: rotate(-360deg);
+  }
+
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes rotated {
+  0% {
+    -webkit-transform: rotate(-360deg);
+    transform: rotate(-360deg);
+  }
+
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@-webkit-keyframes rotatey {
+  0% {
+    -webkit-transform: rotateY(-360deg) rotateX(-90deg);
+    transform: rotateY(-360deg) rotateX(-90deg);
+  }
+
+  100% {
+    -webkit-transform: rotateY(360deg) rotateX(90deg);
+    transform: rotateY(360deg) rotateX(90deg);
+  }
+}
+
+@keyframes rotatey {
+  0% {
+    -webkit-transform: rotateY(-360deg) rotateX(-90deg);
+    transform: rotateY(-360deg) rotateX(-90deg);
+  }
+
+  100% {
+    -webkit-transform: rotateY(360deg) rotateX(90deg);
+    transform: rotateY(360deg) rotateX(90deg);
+  }
+}
+
+@-webkit-keyframes ripple-white {
+  0% {
+    opacity: 0;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+
+  40% {
+    opacity: 1;
+    -webkit-transform: scale(1.2);
+    transform: scale(1.2);
+  }
+
+  100% {
+    opacity: 0;
+    -webkit-transform: scale(1.4);
+    transform: scale(1.4);
+  }
+}
+
+@keyframes ripple-white {
+  0% {
+    opacity: 0;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+
+  40% {
+    opacity: 1;
+    -webkit-transform: scale(1.2);
+    transform: scale(1.2);
+  }
+
+  100% {
+    opacity: 0;
+    -webkit-transform: scale(1.4);
+    transform: scale(1.4);
+  }
+}
+
+@-webkit-keyframes scale-up-three {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+
+  40% {
+    -webkit-transform: scale(0.4);
+    transform: scale(0.4);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@keyframes scale-up-three {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+
+  40% {
+    -webkit-transform: scale(0.4);
+    transform: scale(0.4);
+  }
+
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+@-webkit-keyframes sticky {
+  0% {
+    top: -200px;
+  }
+
+  100% {
+    top: 0;
+  }
+}
+
+@keyframes sticky {
+  0% {
+    top: -200px;
+  }
+
+  100% {
+    top: 0;
+  }
+}
+
+/*------------------------------------
+  Modern Scroll-Reveal Choreography
+------------------------------------*/
+[data-reveal] {
+  opacity: 0;
+  will-change: opacity, transform;
+  transition:
+    opacity 0.72s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-reveal="up"] {
+  transform: translate3d(0, 36px, 0);
+}
+
+[data-reveal="down"] {
+  transform: translate3d(0, -28px, 0);
+}
+
+[data-reveal="left"] {
+  transform: translate3d(-44px, 0, 0);
+}
+
+[data-reveal="right"] {
+  transform: translate3d(44px, 0, 0);
+}
+
+[data-reveal="zoom"] {
+  transform: scale(0.92) translate3d(0, 18px, 0);
+}
+
+[data-reveal="pop"] {
+  transform: scale(0.88) translate3d(0, 28px, 0);
+  transition:
+    opacity 0.62s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.68s cubic-bezier(0.34, 1.45, 0.64, 1);
+}
+
+[data-reveal].is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,457 @@
+/*------------------------------------
+  Pixel-Perfect Responsive Overrides
+------------------------------------*/
+
+/* Large tablets & small desktops (< 1200px) */
+@media (max-width: 1199.98px) {
+  .header-menu-area {
+    .main-menu .navbar-nav > li > a {
+      padding: 0.5rem 0.68rem;
+      font-size: 0.88rem;
+    }
+  }
+
+  .banner-area,
+  .banner-section {
+    .slider-text h1 {
+      font-size: clamp(2.1rem, 4.6vw, 3.6rem);
+    }
+  }
+
+  .intro-section .intro-image-container .f-desc-card {
+    right: 1.25rem;
+    bottom: 1.25rem;
+    max-width: 420px;
+    padding: 1.65rem 1.85rem;
+  }
+}
+
+/* Tablets (< 992px) */
+@media (max-width: 991.98px) {
+  .section-padding {
+    padding: 3.75rem 0;
+  }
+
+  .section-title {
+    h1,
+    h2 {
+      font-size: clamp(1.65rem, 3.8vw, 2.25rem);
+      line-height: 1.2;
+    }
+
+    p {
+      font-size: 0.96rem;
+    }
+  }
+
+  .header-menu-area {
+    padding: 0.72rem 0;
+
+    .logo .brand-logo-link img {
+      max-height: 38px;
+      max-width: 160px;
+    }
+
+    .main-menu {
+      display: none;
+    }
+  }
+
+  .banner-area,
+  .banner-section {
+    .hero-stage {
+      min-height: clamp(500px, calc(100svh - 96px), 740px);
+      padding: 4rem 0 5.5rem;
+    }
+
+    .slider-text {
+      max-width: 660px;
+
+      h1 {
+        font-size: clamp(2rem, 5vw, 3.15rem);
+      }
+
+      .hero-subtitle {
+        font-size: 1.05rem;
+      }
+    }
+
+    .slider-container,
+    #homeBannerSlider {
+      .slick-arrow {
+        width: 40px;
+        height: 40px;
+
+        &.prev {
+          left: 12px;
+        }
+
+        &.next {
+          right: 12px;
+        }
+      }
+    }
+  }
+
+  .booking-section {
+    margin-top: -36px;
+
+    .booking-form-wrap {
+      padding: 1.35rem;
+      border-radius: var(--radius-lg);
+    }
+  }
+
+  .intro-section .intro-image-container {
+    .f-desc-card {
+      position: static;
+      max-width: 100%;
+      border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+      box-shadow: none;
+      border-top: 1px solid var(--border-subtle);
+    }
+  }
+
+  .facility-section-area .feature-img .feature-abs-con {
+    left: 16px;
+    bottom: 16px;
+  }
+}
+
+/* Mobile landscape & large phones (< 768px) */
+@media (max-width: 767.98px) {
+  body {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .section-padding {
+    padding: 3.15rem 0;
+  }
+
+  .section-title {
+    .title-top {
+      font-size: 0.74rem;
+      letter-spacing: 0.1em;
+      padding: 0.36rem 0.85rem;
+      margin-bottom: 0.75rem;
+    }
+
+    h1,
+    h2 {
+      font-size: clamp(1.5rem, 5.5vw, 1.95rem);
+      line-height: 1.22;
+    }
+
+    p {
+      font-size: 0.92rem;
+    }
+  }
+
+  .header-top-area {
+    padding: 0.45rem 0;
+
+    .topbar-inner {
+      justify-content: center;
+    }
+
+    .topbar-right {
+      margin-left: 0;
+    }
+  }
+
+  .banner-area,
+  .banner-section {
+    .hero-stage {
+      min-height: clamp(460px, calc(100svh - 88px), 620px);
+      padding: 3.25rem 0 4.5rem;
+    }
+
+    .hero-scroll-cue {
+      display: none;
+    }
+
+    .slider-text {
+      padding: 0 0.25rem;
+
+      .hero-eyebrow {
+        font-size: 0.74rem;
+        padding: 0.38rem 0.9rem;
+        letter-spacing: 0.09em;
+        margin-bottom: 1rem;
+      }
+
+      h1 {
+        font-size: clamp(1.75rem, 6.8vw, 2.45rem);
+        line-height: 1.14;
+        margin-bottom: 1rem;
+      }
+
+      .hero-subtitle {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 1.4rem;
+      }
+
+      .hero-cta-group {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.7rem;
+        margin-top: 1.35rem;
+
+        .btn-hero {
+          width: 100%;
+          padding: 0.85rem 1.4rem;
+          font-size: 0.92rem;
+        }
+      }
+    }
+
+    .slider-container,
+    #homeBannerSlider {
+      .slick-arrow {
+        display: none !important;
+      }
+
+      .slick-dots {
+        bottom: 20px;
+        gap: 0.45rem;
+
+        li button {
+          width: 8px;
+          height: 8px;
+        }
+
+        li.slick-active button {
+          width: 24px;
+        }
+      }
+    }
+  }
+
+  .booking-section {
+    margin-top: 1rem;
+    padding-top: 0.5rem;
+
+    .booking-form-wrap {
+      padding: 1.15rem;
+
+      .input-wrap label {
+        font-size: 0.78rem;
+      }
+    }
+  }
+
+  .welcome-section {
+    .welcome-lead {
+      font-size: 0.94rem;
+      line-height: 1.7;
+    }
+
+    .counter .counter-box {
+      padding: 1rem 0.75rem;
+
+      .counter-number {
+        font-size: 1.45rem;
+      }
+
+      p {
+        font-size: 0.8rem;
+      }
+    }
+  }
+
+  .featured-package-area .package-showcase-card {
+    .package-card-body {
+      padding: 1.35rem 1.35rem 1.5rem;
+
+      &.package-card-icon-layout {
+        padding: 1.85rem 1.35rem 1.65rem;
+      }
+
+      h4 {
+        font-size: 1.1rem;
+      }
+
+      p {
+        font-size: 0.9rem;
+      }
+    }
+  }
+
+  .single-room .room-desc {
+    padding: 1.25rem;
+
+    h4,
+    .room-title {
+      font-size: 1.12rem;
+    }
+
+    p.description {
+      font-size: 0.88rem;
+    }
+
+    .room-info {
+      font-size: 0.8rem;
+    }
+  }
+
+  .facility-section-area {
+    .feature-list .feature-list-item {
+      padding: 1rem;
+      gap: 0.85rem;
+
+      .feature-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 1.05rem;
+      }
+
+      .feature-copy {
+        h4 {
+          font-size: 1rem;
+        }
+
+        p {
+          font-size: 0.88rem;
+        }
+      }
+    }
+
+    .feature-img .feature-abs-con {
+      padding: 0.7rem 1rem;
+      left: 12px;
+      bottom: 12px;
+
+      .f-inner p {
+        font-size: 0.8rem;
+      }
+    }
+  }
+
+  .cta-section {
+    text-align: center;
+    padding: 3.5rem 0;
+
+    .cta-left-content {
+      h1 {
+        font-size: clamp(1.55rem, 6vw, 2.1rem);
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 1.35rem;
+      }
+    }
+
+    .video-icon .video-popup {
+      width: 68px;
+      height: 68px;
+      font-size: 1.25rem;
+    }
+  }
+
+  .faq-section-area .feature-accordion .accordion-item {
+    .accordion-button {
+      font-size: 0.94rem;
+      padding: 0.95rem 1.1rem;
+    }
+
+    .accordion-body {
+      font-size: 0.9rem;
+      padding: 0.25rem 1.1rem 1rem;
+    }
+  }
+
+  .feedback-section-area .single-feedback-box {
+    padding: 1.5rem;
+    margin: 0.25rem 0.25rem;
+
+    .feedback-comment {
+      font-size: 0.93rem;
+    }
+  }
+
+  .blog-area .single-latest-blog .blog-desc {
+    padding: 1.25rem;
+
+    .blog-title {
+      font-size: 1.05rem;
+    }
+
+    .blog-summary {
+      font-size: 0.88rem;
+    }
+  }
+
+  footer {
+    .footer-top {
+      padding: 3rem 0 2rem;
+
+      .footer-quick-links {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-about-text,
+      .footer-contact-list li {
+        font-size: 0.88rem;
+      }
+    }
+
+    .footer-bottom .footer-bottom-inner {
+      justify-content: center;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+  }
+
+  .back-top {
+    right: 16px;
+    bottom: 16px;
+
+    .back-to-top {
+      width: 42px;
+      height: 42px;
+    }
+  }
+}
+
+/* Small phones (< 576px) */
+@media (max-width: 575.98px) {
+  .header-menu-area {
+    .logo .brand-logo-link img {
+      max-height: 34px;
+      max-width: 138px;
+    }
+
+    .lang-select {
+      padding: 0.2rem 0.5rem;
+      height: 36px;
+
+      .lang-icon {
+        display: none;
+      }
+
+      .nice-select {
+        font-size: 0.78rem;
+      }
+    }
+  }
+
+  .banner-area,
+  .banner-section {
+    .hero-stage {
+      min-height: clamp(420px, calc(100svh - 84px), 560px);
+      padding: 2.75rem 0 4rem;
+    }
+
+    .slider-text {
+      .hero-eyebrow {
+        font-size: 0.7rem;
+        padding: 0.34rem 0.78rem;
+      }
+
+      h1 {
+        font-size: clamp(1.55rem, 7vw, 2.05rem);
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+:root {
+  --color-panel: #2E6F5E;
+}
+
+@import "quill/dist/quill.snow.css";
+@import "./../css/main.css";
+
+.login-main {
+  background-position: center center;
+  background-size: cover;
+}
+
+.quill-editor-wrapper {
+  background: #fff;
+  .ql-editor {
+    min-height: 200px;
+  }
+}
+
+ul.allow-list-type {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+}
+
+.popup-form-container {
+  .card {
+    .card-body {
+      overflow: hidden;
+    }
+  }
+  img.popup-image-type {
+    height: 220px;
+    width: 100%;
+
+    transition: all 1s;
+
+    &:hover {
+      -webkit-transform: scale(1.1);
+      transform: scale(1.1);
+    }
+  }
+}

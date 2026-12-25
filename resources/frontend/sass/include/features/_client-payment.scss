@@ -1,0 +1,30 @@
+.card.payment-card {
+  .input-wrap {
+    margin-bottom: 1rem;
+    .nice-select,
+    input {
+      height: 42px;
+      line-height: 36px;
+    }
+  }
+}
+
+.payment-info-panel {
+  input[name="search"] {
+    height: 50px;
+    font-size: 15px;
+    padding: 0 30px;
+  }
+
+  .table {
+    tbody {
+      font-size: 15px;
+    }
+  }
+
+  ::placeholder {
+    color: var(--bs-secondary);
+    font-size: 15px;
+    color: #aaa;
+  }
+}

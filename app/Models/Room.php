@@ -1,0 +1,51 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Casts\Attribute;
+use Illuminate\Database\Eloquent\Model;
+
+class Room extends Model
+{
+    protected $guarded = ['id'];
+
+    public function roomType()
+    {
+        return $this->belongsTo(RoomType::class);
+    }
+
+    public function booked()
+    {
+        return $this->hasMany(BookedRoom::class, 'room_id');
+    }
+
+    public function scopeActive($query)
+    {
+        return $query->where('status', 1);
+    }
+
+    public function scopeDisabled($query)
+    {
+        return $query->where('status', 0);
+    }
+
+    public function statusBadge(): Attribute
+    {
+        return new Attribute(
+            get: fn () => $this->badgeData(),
+        );
+    }
+
+    public function badgeData()
+    {
+        $html = '';
+
+        if ($this->status == 1) {
+            $html = '<span class="badge badge--success">'.trans('Enabled').'</span>';
+        } else {
+            $html = '<span><span class="badge badge--danger">'.trans('Disabled').'</span></span>';
+        }
+
+        return $html;
+    }
+}
